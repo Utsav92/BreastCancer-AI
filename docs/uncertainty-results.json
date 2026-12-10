@@ -1,0 +1,83 @@
+{
+  "model_id": "busi-cnn-20261129-151251-cc997d__cnn",
+  "conditions": [
+    {
+      "condition": "source_test",
+      "samples": 11,
+      "mean_entropy": 1.0986071825027466,
+      "abstention_rate": 1.0
+    },
+    {
+      "condition": "synthetic_uniform_noise",
+      "samples": 11,
+      "mean_entropy": 1.098563313484192,
+      "abstention_rate": 1.0
+    },
+    {
+      "condition": "synthetic_darkening",
+      "samples": 11,
+      "mean_entropy": 1.0986065864562988,
+      "abstention_rate": 1.0
+    },
+    {
+      "condition": "synthetic_brightening",
+      "samples": 11,
+      "mean_entropy": 1.0986074209213257,
+      "abstention_rate": 1.0
+    }
+  ],
+  "mc_dropout": {
+    "passes": 10,
+    "samples": 4,
+    "class_score_mean": [
+      [
+        0.311465322971344,
+        0.3473147749900818,
+        0.3412199020385742
+      ],
+      [
+        0.3419826030731201,
+        0.3371202051639557,
+        0.32089725136756897
+      ],
+      [
+        0.28355345129966736,
+        0.3614909052848816,
+        0.35495567321777344
+      ],
+      [
+        0.3180270493030548,
+        0.3404679596424103,
+        0.3415049910545349
+      ]
+    ],
+    "class_score_std": [
+      [
+        0.06786421686410904,
+        0.06005701795220375,
+        0.0188969224691391
+      ],
+      [
+        0.06903685629367828,
+        0.06634101271629333,
+        0.033908162266016006
+      ],
+      [
+        0.05708223581314087,
+        0.04629179462790489,
+        0.02312043495476246
+      ],
+      [
+        0.054911065846681595,
+        0.04375157132744789,
+        0.030338220298290253
+      ]
+    ],
+    "calibration": "Raw MC-dropout scores; not temperature calibrated"
+  },
+  "explanation_consistency": {
+    "horizontal_flip_correlation": 0.7746415259897194,
+    "limitation": "Transformation stability alone does not establish explanation correctness"
+  },
+  "limitation": "Synthetic corruption and random noise are software stress tests, not a validated medical OOD detector. Fixed abstention threshold is exploratory. No clinical risk probabilities or fairness claims."
+}

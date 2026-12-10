@@ -1,0 +1,10 @@
+seed: 42
+device: auto
+epochs: 3
+batch_size: 8
+size: 224
+lr: 0.001
+gradient_accumulation: 1
+gradient_clip: 1.0
+patience: 3
+

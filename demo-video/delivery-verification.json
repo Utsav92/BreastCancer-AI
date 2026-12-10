@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "file": "demo-video/renders/BreastCancer-AI-2-minute-demo.mp4",
+  "duration_seconds": 120.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 3600,
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "bytes": 7823371,
+  "sha256": "a675b4d464cc059df8d329f6e47ccaa5caa19ff04d036c0184bc6329292f04fa",
+  "audio_streams": 0,
+  "decoded_frames": 16,
+  "distinct_scan_plates": 12,
+  "source_counts": {
+    "normal": 4,
+    "benign": 4,
+    "malignant": 4
+  },
+  "actual_abstentions": 12,
+  "scope": "Real public ultrasound images, separate source labels and actual saved model outputs; research only"
+}

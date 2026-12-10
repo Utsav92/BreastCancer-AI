@@ -1,0 +1,30 @@
+<template>
+<style>
+@font-face{font-family:Manrope;src:url('assets/fonts/Manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+*{box-sizing:border-box}#root{position:absolute;inset:0;color:#edf4f1;font-family:Manrope,sans-serif;background:#101416;overflow:hidden}
+.bg{position:absolute;inset:0;background:#101416}.body{position:absolute;inset:0}
+h1,h2,h3,p,figure{margin:0}h1{font-weight:650;letter-spacing:-.045em;line-height:1.1}h2{font-weight:600;letter-spacing:-.025em}
+.footer{position:absolute;left:120px;right:120px;top:985px;border-top:1px solid #35443f;padding-top:18px;font-size:28px;color:#b9cdc4;display:flex;justify-content:space-between;gap:30px;line-height:1.3}
+.footer span{display:block}.muted{color:#aec3bb}.line{position:absolute;background:#34433e;height:1px}.light{background:#e8f0e9;color:#172b22}.light .muted{color:#52685e}
+.counter{font-size:28px;color:#b9cdc4;letter-spacing:.04em}.image-stage{position:absolute;background:#050707;overflow:hidden}
+.image-stage img,.image-stage svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.label{font-size:28px;letter-spacing:.06em;font-weight:600}.copy{font-size:32px;line-height:1.5;letter-spacing:-.015em}
+.tile{overflow:hidden;background:#050707;position:absolute}.tile img{width:100%;height:100%;object-fit:contain}
+
+</style>
+<div id="root" data-composition-id="intro" data-width="1920" data-height="1080" data-duration="8" data-composition-variables="[]">
+<div class="bg"></div><div class="body"><h1 id="intro-title" style="position:absolute;left:120px;top:150px;width:825px;font-size:90px;line-height:1.12">12 real<br/>ultrasound scans</h1>
+<p id="intro-categories" class="copy" style="position:absolute;left:124px;top:430px;width:790px;font-size:43px;line-height:1.6"><span style="color:#a0ddc7">Normal</span> · <span style="color:#a9c9ee">Benign</span> · <span style="color:#e9b2c6">Malignant</span></p>
+<p id="intro-truth" class="copy muted" style="position:absolute;left:124px;top:550px;width:750px">Real public images.<br/>Actual saved model outputs.</p>
+<p id="intro-count" class="copy" style="position:absolute;left:124px;top:730px;width:770px;color:#a0ddc7">Four source examples per category</p>
+<div class="tile opener-tile" style="left:1020px;top:135px;width:225px;height:172px"><img id="intro-image-0" class="clip" data-start="0" data-duration="8" src="assets/scans/normal_61.png" alt="BUSI normal_61"/></div><div class="tile opener-tile" style="left:1260px;top:135px;width:225px;height:172px"><img id="intro-image-1" class="clip" data-start="0" data-duration="8" src="assets/scans/benign_350.png" alt="BUSI benign_350"/></div><div class="tile opener-tile" style="left:1500px;top:135px;width:225px;height:172px"><img id="intro-image-2" class="clip" data-start="0" data-duration="8" src="assets/scans/malignant_197.png" alt="BUSI malignant_197"/></div><div class="tile opener-tile" style="left:1020px;top:325px;width:225px;height:172px"><img id="intro-image-3" class="clip" data-start="0" data-duration="8" src="assets/scans/normal_85.png" alt="BUSI normal_85"/></div><div class="tile opener-tile" style="left:1260px;top:325px;width:225px;height:172px"><img id="intro-image-4" class="clip" data-start="0" data-duration="8" src="assets/scans/benign_139.png" alt="BUSI benign_139"/></div><div class="tile opener-tile" style="left:1500px;top:325px;width:225px;height:172px"><img id="intro-image-5" class="clip" data-start="0" data-duration="8" src="assets/scans/malignant_90.png" alt="BUSI malignant_90"/></div><div class="tile opener-tile" style="left:1020px;top:515px;width:225px;height:172px"><img id="intro-image-6" class="clip" data-start="0" data-duration="8" src="assets/scans/normal_42.png" alt="BUSI normal_42"/></div><div class="tile opener-tile" style="left:1260px;top:515px;width:225px;height:172px"><img id="intro-image-7" class="clip" data-start="0" data-duration="8" src="assets/scans/benign_294.png" alt="BUSI benign_294"/></div><div class="tile opener-tile" style="left:1500px;top:515px;width:225px;height:172px"><img id="intro-image-8" class="clip" data-start="0" data-duration="8" src="assets/scans/malignant_120.png" alt="BUSI malignant_120"/></div><div class="tile opener-tile" style="left:1020px;top:705px;width:225px;height:172px"><img id="intro-image-9" class="clip" data-start="0" data-duration="8" src="assets/scans/normal_45.png" alt="BUSI normal_45"/></div><div class="tile opener-tile" style="left:1260px;top:705px;width:225px;height:172px"><img id="intro-image-10" class="clip" data-start="0" data-duration="8" src="assets/scans/benign_141.png" alt="BUSI benign_141"/></div><div class="tile opener-tile" style="left:1500px;top:705px;width:225px;height:172px"><img id="intro-image-11" class="clip" data-start="0" data-duration="8" src="assets/scans/malignant_144.png" alt="BUSI malignant_144"/></div><div class="footer"><span>RESEARCH ONLY · NOT FOR CLINICAL DIAGNOSIS</span><span>BreastCancer AI · BUSI ultrasound</span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#intro-title',{x:-35},{x:0,duration:.5,ease:'power3.out'},0);
+tl.fromTo('.opener-tile',{opacity:.35},{opacity:1,duration:.7,stagger:.13,ease:'power2.out'},.3);
+tl.fromTo('#intro-truth',{opacity:0},{opacity:1,duration:.45},2.2);
+tl.fromTo('#intro-count',{opacity:0},{opacity:1,duration:.45},4.1);
+window.__timelines["intro"]=tl;
+</script>
+</template>

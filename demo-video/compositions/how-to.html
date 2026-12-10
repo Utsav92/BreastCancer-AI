@@ -1,0 +1,28 @@
+<template>
+<style>
+@font-face{font-family:Manrope;src:url('assets/fonts/Manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+*{box-sizing:border-box}#root{position:absolute;inset:0;color:#edf4f1;font-family:Manrope,sans-serif;background:#101416;overflow:hidden}
+.bg{position:absolute;inset:0;background:#101416}.body{position:absolute;inset:0}
+h1,h2,h3,p,figure{margin:0}h1{font-weight:650;letter-spacing:-.045em;line-height:1.1}h2{font-weight:600;letter-spacing:-.025em}
+.footer{position:absolute;left:120px;right:120px;top:985px;border-top:1px solid #35443f;padding-top:18px;font-size:28px;color:#b9cdc4;display:flex;justify-content:space-between;gap:30px;line-height:1.3}
+.footer span{display:block}.muted{color:#aec3bb}.line{position:absolute;background:#34433e;height:1px}.light{background:#e8f0e9;color:#172b22}.light .muted{color:#52685e}
+.counter{font-size:28px;color:#b9cdc4;letter-spacing:.04em}.image-stage{position:absolute;background:#050707;overflow:hidden}
+.image-stage img,.image-stage svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.label{font-size:28px;letter-spacing:.06em;font-weight:600}.copy{font-size:32px;line-height:1.5;letter-spacing:-.015em}
+.tile{overflow:hidden;background:#050707;position:absolute}.tile img{width:100%;height:100%;object-fit:contain}
+
+</style>
+<div id="root" data-composition-id="how-to" data-width="1920" data-height="1080" data-duration="6" data-composition-variables="[]">
+<div class="bg"></div><div class="body"><div style="position:absolute;inset:0;background:#e8f0e9"></div>
+<h1 id="how-title" style="position:absolute;left:120px;top:125px;width:1650px;font-size:76px;color:#172b22">Read labels and outputs separately</h1>
+<div id="how-source" style="position:absolute;left:125px;top:350px;width:780px;color:#172b22"><p class="label" style="color:#52685e">SOURCE ANNOTATION</p><h2 style="font-size:65px;margin-top:30px;line-height:1.35">Normal, benign<br/>or malignant</h2><p class="copy" style="margin-top:35px">The label supplied by the public dataset.</p></div>
+<div style="position:absolute;left:960px;top:340px;width:1px;height:470px;background:#a5b9aa"></div>
+<div id="how-model" style="position:absolute;left:1045px;top:350px;width:735px;color:#172b22"><p class="label" style="color:#52685e">SAVED CNN OUTPUT</p><h2 style="font-size:65px;margin-top:30px;line-height:1.35">Class scores<br/>and abstention</h2><p class="copy" style="margin-top:35px">An uncertain model does not issue a diagnosis.</p></div>
+<p class="copy" style="position:absolute;left:125px;top:900px;color:#52685e">Calibrated class scores are not a patient’s cancer risk.</p></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#how-source',{opacity:0,x:-24},{opacity:1,x:0,duration:.5,ease:'power3.out'},0);tl.fromTo('#how-model',{opacity:0,x:24},{opacity:1,x:0,duration:.5,ease:'power3.out'},.8);
+window.__timelines["how-to"]=tl;
+</script>
+</template>

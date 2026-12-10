@@ -1,0 +1,167 @@
+[
+  {
+    "model_id": "busi-detector-20261130-042216-a0fe0d__detector",
+    "model_name": "Lesion FPN",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 127.14019999839365,
+    "p95_ms": 271.9518250160035,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "busi-vit-20261129-151451-cd6fb7__vit",
+    "model_name": "Vision Transformer",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 56.05909999576397,
+    "p95_ms": 77.24802999873646,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "busi-unet-20261129-151251-6ad227__unet",
+    "model_name": "U-Net",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 331.5934499987634,
+    "p95_ms": 442.43236500333296,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "busi-cnn-20261129-151251-cc997d__cnn",
+    "model_name": "BreastNet-CNN",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 86.42680000048131,
+    "p95_ms": 115.85980001400456,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-mlp-20261129-151217-d04702__mlp",
+    "model_name": "Tabular MLP",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 22.7683999837609,
+    "p95_ms": 25.85018499812577,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__logistic-regression",
+    "model_name": "Logistic Regression",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 23.500049996073358,
+    "p95_ms": 27.119574999960605,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__support-vector-machine",
+    "model_name": "Support Vector Machine",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 25.59159998781979,
+    "p95_ms": 30.507010004657786,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__k-nearest-neighbors",
+    "model_name": "K-Nearest Neighbors",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 30.039350007427856,
+    "p95_ms": 36.46931500552455,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__decision-tree",
+    "model_name": "Decision Tree",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 19.00010000099428,
+    "p95_ms": 21.004765000543557,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__random-forest",
+    "model_name": "Random Forest",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 116.14030000055209,
+    "p95_ms": 135.3642500078422,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__extra-trees",
+    "model_name": "Extra Trees",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 100.0159499963047,
+    "p95_ms": 107.31799000350293,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__gradient-boosting",
+    "model_name": "Gradient Boosting",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 20.05694998661056,
+    "p95_ms": 23.031749999790918,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__naive-bayes",
+    "model_name": "Naive Bayes",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 22.594650014070794,
+    "p95_ms": 26.619505009148266,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__xgboost",
+    "model_name": "XGBoost",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 23.873400001320988,
+    "p95_ms": 26.642384989827406,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  },
+  {
+    "model_id": "wisconsin-classical-20261129-151000-d165e9__lightgbm",
+    "model_name": "LightGBM",
+    "device": "cpu",
+    "batch_size": 1,
+    "warmup": 2,
+    "repetitions": 8,
+    "median_ms": 24.841700011165813,
+    "p95_ms": 28.318965002836194,
+    "scope": "Local inference service including provenance and response serialization; no HTTP transport"
+  }
+]

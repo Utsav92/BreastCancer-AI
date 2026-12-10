@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T04:39:03.502615+00:00",
+  "title": "Design System: BreastCancer AI",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Primary",
+        "tonalRamp": [
+          "oklch(15% 0.0695 170.28)",
+          "oklch(26% 0.0695 170.28)",
+          "oklch(38% 0.0695 170.28)",
+          "oklch(49% 0.0695 170.28)",
+          "oklch(61% 0.0695 170.28)",
+          "oklch(72% 0.0695 170.28)",
+          "oklch(84% 0.0695 170.28)",
+          "oklch(95% 0.0695 170.28)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Primary Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0622 169.11)",
+          "oklch(26% 0.0622 169.11)",
+          "oklch(38% 0.0622 169.11)",
+          "oklch(49% 0.0622 169.11)",
+          "oklch(61% 0.0622 169.11)",
+          "oklch(72% 0.0622 169.11)",
+          "oklch(84% 0.0622 169.11)",
+          "oklch(95% 0.0622 169.11)"
+        ]
+      },
+      "on-primary": {
+        "role": "primary",
+        "displayName": "On Primary",
+        "tonalRamp": [
+          "oklch(15% 0.0357 168.22)",
+          "oklch(26% 0.0357 168.22)",
+          "oklch(38% 0.0357 168.22)",
+          "oklch(49% 0.0357 168.22)",
+          "oklch(61% 0.0357 168.22)",
+          "oklch(72% 0.0357 168.22)",
+          "oklch(84% 0.0357 168.22)",
+          "oklch(95% 0.0357 168.22)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0075 229.34)",
+          "oklch(26% 0.0075 229.34)",
+          "oklch(38% 0.0075 229.34)",
+          "oklch(49% 0.0075 229.34)",
+          "oklch(61% 0.0075 229.34)",
+          "oklch(72% 0.0075 229.34)",
+          "oklch(84% 0.0075 229.34)",
+          "oklch(95% 0.0075 229.34)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Rail",
+        "tonalRamp": [
+          "oklch(15% 0.0086 223.94)",
+          "oklch(26% 0.0086 223.94)",
+          "oklch(38% 0.0086 223.94)",
+          "oklch(49% 0.0086 223.94)",
+          "oklch(61% 0.0086 223.94)",
+          "oklch(72% 0.0086 223.94)",
+          "oklch(84% 0.0086 223.94)",
+          "oklch(95% 0.0086 223.94)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0106 229.47)",
+          "oklch(26% 0.0106 229.47)",
+          "oklch(38% 0.0106 229.47)",
+          "oklch(49% 0.0106 229.47)",
+          "oklch(61% 0.0106 229.47)",
+          "oklch(72% 0.0106 229.47)",
+          "oklch(84% 0.0106 229.47)",
+          "oklch(95% 0.0106 229.47)"
+        ]
+      },
+      "divider": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "tonalRamp": [
+          "oklch(15% 0.0142 226.48)",
+          "oklch(26% 0.0142 226.48)",
+          "oklch(38% 0.0142 226.48)",
+          "oklch(49% 0.0142 226.48)",
+          "oklch(61% 0.0142 226.48)",
+          "oklch(72% 0.0142 226.48)",
+          "oklch(84% 0.0142 226.48)",
+          "oklch(95% 0.0142 226.48)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "tonalRamp": [
+          "oklch(15% 0.0070 219.56)",
+          "oklch(26% 0.0070 219.56)",
+          "oklch(38% 0.0070 219.56)",
+          "oklch(49% 0.0070 219.56)",
+          "oklch(61% 0.0070 219.56)",
+          "oklch(72% 0.0070 219.56)",
+          "oklch(84% 0.0070 219.56)",
+          "oklch(95% 0.0070 219.56)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0225 223.11)",
+          "oklch(26% 0.0225 223.11)",
+          "oklch(38% 0.0225 223.11)",
+          "oklch(49% 0.0225 223.11)",
+          "oklch(61% 0.0225 223.11)",
+          "oklch(72% 0.0225 223.11)",
+          "oklch(84% 0.0225 223.11)",
+          "oklch(95% 0.0225 223.11)"
+        ]
+      },
+      "selected": {
+        "role": "neutral",
+        "displayName": "Selected",
+        "tonalRamp": [
+          "oklch(15% 0.0259 171.81)",
+          "oklch(26% 0.0259 171.81)",
+          "oklch(38% 0.0259 171.81)",
+          "oklch(49% 0.0259 171.81)",
+          "oklch(61% 0.0259 171.81)",
+          "oklch(72% 0.0259 171.81)",
+          "oklch(84% 0.0259 171.81)",
+          "oklch(95% 0.0259 171.81)"
+        ]
+      },
+      "status-mint-bg": {
+        "role": "neutral",
+        "displayName": "Status Mint Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0324 166.76)",
+          "oklch(26% 0.0324 166.76)",
+          "oklch(38% 0.0324 166.76)",
+          "oklch(49% 0.0324 166.76)",
+          "oklch(61% 0.0324 166.76)",
+          "oklch(72% 0.0324 166.76)",
+          "oklch(84% 0.0324 166.76)",
+          "oklch(95% 0.0324 166.76)"
+        ]
+      },
+      "status-mint-text": {
+        "role": "neutral",
+        "displayName": "Status Mint Text",
+        "tonalRamp": [
+          "oklch(15% 0.0641 166.84)",
+          "oklch(26% 0.0641 166.84)",
+          "oklch(38% 0.0641 166.84)",
+          "oklch(49% 0.0641 166.84)",
+          "oklch(61% 0.0641 166.84)",
+          "oklch(72% 0.0641 166.84)",
+          "oklch(84% 0.0641 166.84)",
+          "oklch(95% 0.0641 166.84)"
+        ]
+      },
+      "status-amber-bg": {
+        "role": "secondary",
+        "displayName": "Status Amber Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0268 78.54)",
+          "oklch(26% 0.0268 78.54)",
+          "oklch(38% 0.0268 78.54)",
+          "oklch(49% 0.0268 78.54)",
+          "oklch(61% 0.0268 78.54)",
+          "oklch(72% 0.0268 78.54)",
+          "oklch(84% 0.0268 78.54)",
+          "oklch(95% 0.0268 78.54)"
+        ]
+      },
+      "status-amber-text": {
+        "role": "secondary",
+        "displayName": "Status Amber Text",
+        "tonalRamp": [
+          "oklch(15% 0.0629 77.14)",
+          "oklch(26% 0.0629 77.14)",
+          "oklch(38% 0.0629 77.14)",
+          "oklch(49% 0.0629 77.14)",
+          "oklch(61% 0.0629 77.14)",
+          "oklch(72% 0.0629 77.14)",
+          "oklch(84% 0.0629 77.14)",
+          "oklch(95% 0.0629 77.14)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Page heading",
+        "purpose": "Manrope page title; responsive 26/29/32px."
+      },
+      "title": {
+        "displayName": "Panel title",
+        "purpose": "Manrope heading within instruments."
+      },
+      "body": {
+        "displayName": "Primary instrument text",
+        "purpose": "Controls, navigation, ledger rows and model cells."
+      },
+      "label": {
+        "displayName": "Supporting context",
+        "purpose": "Panel notes and metadata."
+      },
+      "compact-label": {
+        "displayName": "Compact metadata",
+        "purpose": "Column headings, badges, image overlays."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "loading-spin",
+        "value": "spin 1s linear infinite",
+        "purpose": "Indicates active work; disabled by prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "large",
+        "value": "1550px min-width"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1250px max-width"
+      },
+      {
+        "name": "icon-rail",
+        "value": "980px max-width"
+      },
+      {
+        "name": "mobile",
+        "value": "640px max-width"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Run a local research action.",
+      "html": "<button class=\"ds-primary\">Run experiment</button>",
+      "css": ".ds-primary{font:600 12px 'Segoe UI',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:6px;padding:10px 13px;min-height:40px;cursor:pointer;background:var(--mint);color:#142d24;border:1px solid transparent}.ds-primary:hover:not(:disabled){background:#b7edd8}.ds-primary:focus-visible{outline:2px solid var(--mint);outline-offset:4px}.ds-primary:disabled{opacity:.45;cursor:not-allowed}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Export or open supporting evidence.",
+      "html": "<button class=\"ds-secondary\">Export results</button>",
+      "css": ".ds-secondary{font:600 12px 'Segoe UI',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:6px;padding:10px 13px;min-height:40px;cursor:pointer;background:#1a2226;color:#d6e0e4;border:1px solid #354146}.ds-secondary:hover{background:#283438}.ds-secondary:focus-visible{outline:2px solid var(--mint);outline-offset:4px}.ds-secondary:disabled{opacity:.45;cursor:not-allowed}"
+    },
+    {
+      "name": "Text action",
+      "kind": "button",
+      "description": "A supporting route within an instrument.",
+      "html": "<button class=\"ds-text\">Explore source samples</button>",
+      "css": ".ds-text{font:500 12px 'Segoe UI',sans-serif;display:inline-flex;gap:8px;align-items:center;color:var(--mint);background:none;border:0;padding:0;cursor:pointer}.ds-text:hover{color:#d2f3e7}.ds-text:focus-visible{outline:2px solid var(--mint);outline-offset:4px}"
+    },
+    {
+      "name": "Research field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A named source or experiment control.",
+      "html": "<label class=\"ds-field\">Research sample<select class=\"ds-select\"><option>Public sample · source annotation</option><option>Another source sample</option></select></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:9px;font:400 12px 'Segoe UI',sans-serif;color:#b5c6ce}.ds-select{font:400 12px 'Segoe UI',sans-serif;border:1px solid #39484f;background:#121b1f;color:#d8e5eb;border-radius:6px;padding:10px 12px;min-width:0;max-width:100%;cursor:pointer}.ds-select:focus-visible{outline:2px solid var(--mint);outline-offset:4px}"
+    },
+    {
+      "name": "Module navigation",
+      "kind": "nav",
+      "refersTo": "navigation-selected",
+      "description": "Selected module with an accessible SVG icon.",
+      "html": "<nav aria-label=\"Research modules\"><button class=\"ds-nav\" aria-label=\"Research overview\" aria-current=\"page\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M9 3h6M10 3v6L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2L14 9V3M7 15h10\"/></svg><span>Research overview</span><span class=\"ds-active\"></span></button></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:11px;width:100%;text-align:left;border:0;border-radius:6px;padding:11px 12px;min-height:43px;margin:2px 0;font:400 12px 'Segoe UI',sans-serif;color:var(--mint);background:#22342e;cursor:pointer}.ds-nav:hover{color:var(--mint);background:#22342e}.ds-nav:focus-visible{outline:2px solid var(--mint);outline-offset:4px}.ds-active{margin-left:auto;background:var(--mint);width:5px;height:5px;border-radius:50%}"
+    },
+    {
+      "name": "Availability badge",
+      "kind": "chip",
+      "refersTo": "status-mint",
+      "description": "A textual state plus a compact status dot.",
+      "html": "<span class=\"ds-badge\"><span class=\"ds-dot\"></span>Local</span>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:5px;font:500 10px/1.2 'Segoe UI',sans-serif;white-space:nowrap;background:#22382f;color:#a9dfc8}.ds-dot{width:4px;height:4px;border-radius:50%;background:currentColor;flex-shrink:0}"
+    },
+    {
+      "name": "Instrument panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A flat surface with a heading and measured context.",
+      "html": "<section class=\"ds-panel\"><div class=\"ds-panel-head\"><h2>Measured model results</h2><p>Scores are specific to dataset, split, and task.</p></div><div class=\"ds-note\">Run provenance accompanies each result.</div></section>",
+      "css": ".ds-panel{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden;color:#e5ebed}.ds-panel-head{padding:20px 20px 17px}.ds-panel h2{margin:0;font:600 15px 'Manrope Variable','Segoe UI',sans-serif;letter-spacing:-.015em}.ds-panel p{margin:7px 0 0;font:400 11px/1.6 'Segoe UI',sans-serif;color:var(--muted)}.ds-note{padding:14px 20px;border-top:1px solid var(--line);font:400 11px/1.6 'Segoe UI',sans-serif;color:#a0b3bb}"
+    },
+    {
+      "name": "Experiment ledger",
+      "kind": "custom",
+      "description": "Tabular figures stay aligned with their measured context.",
+      "html": "<div class=\"ds-ledger\"><table class=\"ds-table\"><thead><tr><th>MODEL</th><th>DATASET</th><th>ROC-AUC</th></tr></thead><tbody><tr><td>Saved checkpoint</td><td>Public cohort</td><td class=\"ds-numeric\">—</td></tr></tbody></table></div>",
+      "css": ".ds-ledger{overflow:auto;background:var(--panel)}.ds-table{border-collapse:collapse;width:100%;text-align:left;font-family:'Segoe UI',sans-serif;color:#e5ebed;white-space:nowrap}.ds-table th{background:#1b2428;padding:10px 18px;color:#9aafb8;font-size:10px;letter-spacing:.7px;font-weight:500;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.ds-table td{padding:14px 18px;border-bottom:1px solid #273136;font-size:12px}.ds-table tbody tr:hover{background:#1d292b}.ds-numeric{font-variant-numeric:tabular-nums;color:#d7e6e7}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Local Research Ledger",
+    "overview": "The local research ledger turns a laboratory notebook into a dark operating console. Charcoal instrument panels hold cool white measurements, while pale mint identifies available actions and selected evidence. The interface is dense because researchers compare records, sample provenance, and measured outcomes in the same working session.\n\nThe visual hierarchy gives real source images, tables, and limitations equal credibility. Manrope headings distinguish the workspace from its system-sans instruments; restrained borders and tonal surfaces organize it without decorative elevation.",
+    "keyCharacteristics": [
+      "Charcoal surfaces with pale mint actions and cool white text.",
+      "Compact, legible measurements and explicitly subordinate metadata.",
+      "Flat instrument panels, quiet dividers, and authentic research imagery."
+    ],
+    "rules": [
+      {
+        "name": "The Instrument Accent Rule",
+        "body": "Use pale mint for primary actions, selection, and available states; retain amber for acquisition or exploratory states. Status always carries words as well as color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Ledger Rule",
+        "body": "Keep primary controls and data at the shipped 12px role. Use 10–11px for subordinate metadata and column labels, preserving a separate heading hierarchy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal Panel Rule",
+        "body": "Separate instruments with surface tone and thin borders. The shipped system has no box-shadow vocabulary.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pair measured values with dataset, task, run, and validation context.",
+      "Do preserve visible focus outlines and accessible names when navigation collapses to icons.",
+      "Do use real source images with containment so the full image stays inspectable.",
+      "Do let wide experiment tables scroll on small screens."
+    ],
+    "donts": [
+      "Don't turn unavailable evidence into a successful-looking metric or image.",
+      "Don't use color as the only explanation of status.",
+      "Don't introduce decorative shadows into the flat panel hierarchy.",
+      "Don't promote the remaining tiny auxiliary text or uppercase navigation captions into new display patterns."
+    ]
+  }
+}

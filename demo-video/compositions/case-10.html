@@ -1,0 +1,41 @@
+<template>
+<style>
+@font-face{font-family:Manrope;src:url('assets/fonts/Manrope.woff2') format('woff2');font-weight:200 800;font-display:block}
+*{box-sizing:border-box}#root{position:absolute;inset:0;color:#edf4f1;font-family:Manrope,sans-serif;background:#101416;overflow:hidden}
+.bg{position:absolute;inset:0;background:#101416}.body{position:absolute;inset:0}
+h1,h2,h3,p,figure{margin:0}h1{font-weight:650;letter-spacing:-.045em;line-height:1.1}h2{font-weight:600;letter-spacing:-.025em}
+.footer{position:absolute;left:120px;right:120px;top:985px;border-top:1px solid #35443f;padding-top:18px;font-size:28px;color:#b9cdc4;display:flex;justify-content:space-between;gap:30px;line-height:1.3}
+.footer span{display:block}.muted{color:#aec3bb}.line{position:absolute;background:#34433e;height:1px}.light{background:#e8f0e9;color:#172b22}.light .muted{color:#52685e}
+.counter{font-size:28px;color:#b9cdc4;letter-spacing:.04em}.image-stage{position:absolute;background:#050707;overflow:hidden}
+.image-stage img,.image-stage svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.label{font-size:28px;letter-spacing:.06em;font-weight:600}.copy{font-size:32px;line-height:1.5;letter-spacing:-.015em}
+.tile{overflow:hidden;background:#050707;position:absolute}.tile img{width:100%;height:100%;object-fit:contain}
+
+.score-row{position:absolute;left:1050px;width:710px;font-size:32px;line-height:1.4;display:flex;justify-content:space-between}.score-row strong{font-weight:500;font-variant-numeric:tabular-nums}.score-track{position:absolute;left:0;right:0;top:55px;height:10px;background:#33423d}.score-fill{height:10px;background:#a0ddc7;transform-origin:left center;scale:var(--hf-grow,1) 1}.reference-note{color:#a0ddc7}</style>
+<div id="root" data-composition-id="case-10" data-width="1920" data-height="1080" data-duration="7" data-composition-variables="[{&quot;id&quot;: &quot;sample_id&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Dataset sample ID&quot;, &quot;default&quot;: &quot;normal_45&quot;}, {&quot;id&quot;: &quot;source_label&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Source dataset label&quot;, &quot;default&quot;: &quot;NORMAL&quot;}, {&quot;id&quot;: &quot;source_image&quot;, &quot;type&quot;: &quot;string&quot;, &quot;label&quot;: &quot;Approved public source image&quot;, &quot;default&quot;: &quot;assets/scans/normal_45.png&quot;}]">
+<div class="bg"></div><div class="body"><p class="counter" style="position:absolute;left:125px;top:80px">SCAN 10 / 12 · PUBLIC ULTRASOUND</p>
+<h1 id="case-10-id" data-var-text="sample_id" style="position:absolute;left:125px;top:129px;font-size:58px">normal_45</h1>
+<div class="image-stage" style="left:120px;top:230px;width:820px;height:630px"><img id="case-10-image" class="clip" data-start="0" data-duration="7" data-var-src="source_image" src="assets/scans/normal_45.png" alt="Actual public BUSI ultrasound normal_45"/><svg id="case-10-reference" viewBox="0 0 767 601" preserveAspectRatio="xMidYMid meet" aria-label="Reference annotation, not model detection" data-layout-ignore="true"><g fill="none" stroke="#a0ddc7" stroke-width="3.5"></g></svg></div>
+<p id="case-10-reference-note" class="reference-note" style="position:absolute;left:130px;top:871px;font-size:28px">Reference mask: empty</p>
+<p style="position:absolute;left:130px;top:923px;font-size:36px;line-height:1.3">Dataset label: <strong data-var-text="source_label" style="color:#a0ddc7;font-weight:650">NORMAL</strong></p>
+<p class="label muted" style="position:absolute;left:1050px;top:130px">ACTUAL MODEL DECISION</p>
+<h2 id="case-10-decision" style="position:absolute;left:1045px;top:183px;font-size:72px;color:#eed09b">ABSTAINED</h2>
+<p id="case-10-decision-note" class="copy muted" style="position:absolute;left:1050px;top:285px;width:720px">Insufficient model confidence</p>
+<p class="label muted" style="position:absolute;left:1050px;top:350px;font-size:28px">CALIBRATED CLASS SCORES</p>
+<div id="case-10-scores"><div class="score-row" style="top:400px"><span>Benign</span><strong>33.2%</strong><div class="score-track"><div class="score-fill" style="width:33.2182586%"></div></div></div><div class="score-row" style="top:504px"><span>Malignant</span><strong>33.4%</strong><div class="score-track"><div class="score-fill" style="width:33.4072202%"></div></div></div><div class="score-row" style="top:608px"><span>Normal</span><strong>33.4%</strong><div class="score-track"><div class="score-fill" style="width:33.3745152%"></div></div></div></div>
+<div id="case-10-details" data-hold="true"><p class="copy muted" style="position:absolute;left:1050px;top:755px;width:710px">Raw top class: <span style="color:#edf4f1">Malignant</span></p>
+<p class="copy muted" style="position:absolute;left:1050px;top:817px;width:710px;font-size:28px">Class scores are not patient risk.</p>
+<p style="position:absolute;left:1050px;top:896px;width:710px;font-size:28px;color:#b9cdc4">Test split</p></div>
+<div class="footer"><span>RESEARCH ONLY · NOT FOR CLINICAL DIAGNOSIS</span><span>BreastNet-CNN · v0.1.0</span></div></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#case-10-id',{x:22},{x:0,duration:.35,ease:'power3.out'},0);
+tl.fromTo('#case-10-decision',{opacity:0},{opacity:1,duration:.35},.65);
+tl.fromTo('#case-10-decision-note',{opacity:0},{opacity:1,duration:.3},.9);
+tl.fromTo('#case-10-scores',{'--hf-grow':0},{'--hf-grow':1,duration:1.2,ease:'power3.out'},1.2);
+tl.fromTo('#case-10-reference',{opacity:0},{opacity:1,duration:.4},3.4);
+tl.fromTo('#case-10-reference-note',{opacity:0},{opacity:1,duration:.3},3.4);
+window.__timelines["case-10"]=tl;
+</script>
+</template>

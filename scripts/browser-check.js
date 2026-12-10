@@ -1,0 +1,50 @@
+async (page) => {
+  const checks=[];
+  await page.setViewportSize({width:1440,height:1050});
+  const pages=[['overview','Research overview'],['classical','Classical machine learning'],['mammography','Mammography analysis'],['ultrasound','Ultrasound analysis'],['pathology','Histopathology laboratory'],['mri','MRI & 3D visualization'],['fusion','Multimodal intelligence'],['training','Model training'],['explain','Explainable AI'],['evaluation','Scientific evaluation']];
+  for(const [hash,title] of pages){
+    await page.goto('http://127.0.0.1:8018/#'+hash);
+    await page.getByRole('heading',{name:title,exact:true,level:1}).waitFor();
+    await page.getByText('CPU connected',{exact:true}).waitFor();
+    if(await page.locator('[role="alert"]').count())throw Error('Alert on '+hash+': '+await page.locator('[role="alert"]').first().textContent());
+    checks.push({name:'Module '+hash,status:'passed'});
+  }
+  await page.goto('http://127.0.0.1:8018/#ultrasound');
+  await page.getByRole('combobox',{name:'Saved model',exact:true}).selectOption({label:'BreastNet-CNN · classification'});
+  await page.getByRole('button',{name:'Run inference',exact:true}).click();
+  await page.getByText('Model abstained',{exact:true}).waitFor();
+  checks.push({name:'CNN inference with actual abstention',status:'passed'});
+  await page.getByRole('combobox',{name:'Saved model',exact:true}).selectOption({label:'U-Net · segmentation'});
+  await page.getByRole('button',{name:'Run inference',exact:true}).click();
+  await page.getByRole('img',{name:'Actual model predicted segmentation mask',exact:true}).waitFor();
+  checks.push({name:'Actual segmentation mask rendering',status:'passed'});
+  await page.getByRole('combobox',{name:'Saved model',exact:true}).selectOption({label:'Lesion FPN · detection'});
+  await page.getByRole('button',{name:'Run inference',exact:true}).click();
+  await page.getByText('predicted boxes',{exact:false}).first().waitFor();
+  checks.push({name:'Detection box canvas rendering',status:'passed'});
+  await page.goto('http://127.0.0.1:8018/#classical');
+  await page.getByRole('button',{name:'Run saved model',exact:true}).click();
+  await page.getByText('Calibrated research score',{exact:false}).first().waitFor();
+  checks.push({name:'Real tabular checkpoint inference',status:'passed'});
+  await page.goto('http://127.0.0.1:8018/#explain');
+  await page.getByRole('combobox',{name:'Saved model',exact:true}).selectOption({label:'BreastNet-CNN · busi'});
+  await page.getByRole('button',{name:'Compute explanation',exact:true}).click();
+  await page.getByRole('img',{name:'Actual model attribution overlay',exact:true}).waitFor();
+  checks.push({name:'Real Grad-CAM overlay rendering',status:'passed'});
+  await page.goto('http://127.0.0.1:8018/#mri');
+  await page.getByRole('button',{name:'Render 3D fixture',exact:true}).waitFor();
+  if(await page.locator('.volume-plane canvas').count()!==3)throw Error('Missing orthogonal synthetic slices');
+  await page.getByRole('button',{name:'Render 3D fixture',exact:true}).click();
+  await page.locator('.vtk-stage canvas').waitFor({timeout:30000});
+  checks.push({name:'VTK synthetic 3D volume and orthogonal slices',status:'passed'});
+  await page.goto('http://127.0.0.1:8018/#training');
+  await page.getByRole('spinbutton',{name:'Epoch budget',exact:true}).isVisible();
+  await page.getByRole('combobox',{name:'Architecture',exact:true}).selectOption('mlp');
+  await page.getByRole('spinbutton',{name:'Epoch budget',exact:true}).fill('1');
+  await page.getByRole('button',{name:'Start experiment',exact:true}).click();
+  await page.getByText('started. The ledger updates',{exact:false}).first().waitFor();
+  await page.getByText('completed',{exact:true}).first().waitFor({timeout:60000});
+  checks.push({name:'Dashboard launched and completed actual training process',status:'passed'});
+  await page.goto('http://127.0.0.1:8018/#overview');
+  return checks;
+}
